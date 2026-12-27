@@ -1,125 +1,127 @@
 {
-    "project": "Astra Stock AI",
-    "release_package": "Public_Release",
-    "created_at_utc": "2026-12-27T17:07:18.240574+00:00",
-    "release_stage": "PREPARED_NOT_PUBLISHED",
-    "project_status": "IN_PROGRESS",
-    "integration_status": "READY_WITH_WARNINGS",
-    "operational_status": "NOT_READY",
-    "v25_release_ready": true,
-    "file_count": 14,
-    "files": [
-        {
-            "release_path": "README.md",
-            "original_project_path": "README.md",
-            "size_bytes": 3909,
-            "sha256": "45c7f8dcdcde9e6253d63f5e531e40c99971b2e557391f88c485b84c6929ca54",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Documentation/ASTRA_ARCHITECTURE.md",
-            "original_project_path": "09_Final_Documentation_and_Release/ASTRA_ARCHITECTURE.md",
-            "size_bytes": 2681,
-            "sha256": "264f54474fd8c3e5ba49c5ecf8d679e7fc4b194a4c1af304f718c4012202854b",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Documentation/ASTRA_MODEL_METHODOLOGY.md",
-            "original_project_path": "09_Final_Documentation_and_Release/ASTRA_MODEL_METHODOLOGY.md",
-            "size_bytes": 1810,
-            "sha256": "f281f584cfbe007f4c3012d3c9ce4a5e6cb0df75bab84a8533bc9158f0c1d4cf",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Documentation/ASTRA_PAPER_TRADING.md",
-            "original_project_path": "09_Final_Documentation_and_Release/ASTRA_PAPER_TRADING.md",
-            "size_bytes": 2224,
-            "sha256": "74b950b46a4f2da6749435ec6f7fe566f56027a7cd8191a4562761ad6790b8cf",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Documentation/ASTRA_SETUP_GUIDE.md",
-            "original_project_path": "09_Final_Documentation_and_Release/ASTRA_SETUP_GUIDE.md",
-            "size_bytes": 2083,
-            "sha256": "9dfab9184049358ced51c2227a8025a01b265eb07d9a8d01c951686eddbf2bb8",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Documentation/ASTRA_RELEASE_CHECKLIST.md",
-            "original_project_path": "09_Final_Documentation_and_Release/ASTRA_RELEASE_CHECKLIST.md",
-            "size_bytes": 2053,
-            "sha256": "3a46f7fe109e7ba7c1a624acbd6e7be768d9fb7ef403c4f9a16e987ab36424b9",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Documentation/ASTRA_V25_RELEASE_NOTES.md",
-            "original_project_path": "05_Intelligent_Compute_Engine/Documentation/ASTRA_V25_RELEASE_NOTES.md",
-            "size_bytes": 2084,
-            "sha256": "33a0107455732d6a8658e392b1499136cb87be69a0b8a934973088bbb8c2787a",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Documentation/ASTRA_PHASE8_FINAL_VALIDATION.md",
-            "original_project_path": "08_Integration_and_Validation/ASTRA_PHASE8_FINAL_VALIDATION_V1.md",
-            "size_bytes": 2494,
-            "sha256": "376072deccf6d2860e6ddea86358048da3c0824e3da43788b8e37c31846b79a1",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Documentation/ASTRA_PHASE8_CLOSURE.md",
-            "original_project_path": "08_Integration_and_Validation/ASTRA_PHASE8_CLOSURE.md",
-            "size_bytes": 945,
-            "sha256": "2cb1667aef741a114ab8270c53dbdd8082efc0e85978aa278cd74b4cd35623db",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Source/astra_intelligent_compute_v25.py",
-            "original_project_path": "05_Intelligent_Compute_Engine/Engine/astra_intelligent_compute_v25.py",
-            "size_bytes": 8471,
-            "sha256": "6c9730b60ca73155e3f5639431731c6366c49c2f7116d68bc00a0568c96bf662",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Configuration/astra_model_config_corrected.json",
-            "original_project_path": "01_Models_and_Configuration/Model_Configurations/astra_model_config_corrected.json",
-            "size_bytes": 510,
-            "sha256": "960ed070d53d7789638684e11d5fa8a3b70f0030e400252e1a8cc9c267f7323f",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Configuration/astra_intelligent_compute_v25_config.json",
-            "original_project_path": "05_Intelligent_Compute_Engine/Configuration/astra_intelligent_compute_v25_config.json",
-            "size_bytes": 1351,
-            "sha256": "b14c27d76d5c04db4af5ee7a616d27c31fb861cd7d14be34758448b97fcaa160",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Validation/astra_v25_release_confirmation.json",
-            "original_project_path": "05_Intelligent_Compute_Engine/Validation_Reports/astra_v25_corrected_release_confirmation.json",
-            "size_bytes": 496,
-            "sha256": "ba4f8ed72b46415965a55a9470025b8247a2d437b8f6f30af4cabc5227c5541e",
-            "verification": "PASS"
-        },
-        {
-            "release_path": "Validation/ASTRA_PHASE8_FINAL_VALIDATION.json",
-            "original_project_path": "08_Integration_and_Validation/ASTRA_PHASE8_FINAL_VALIDATION_V1.json",
-            "size_bytes": 4197,
-            "sha256": "5c6caada8a09dd81494fabf88de11637d8a0177f85daa9eb87b89d950ea58949",
-            "verification": "PASS"
-        }
-    ],
-    "excluded_categories": [
-        "Live and historical paper-trading ledgers",
-        "Raw market data",
-        "Frozen model binaries",
-        "Backup files",
-        "Generated performance dashboard pending visual review",
-        "Temporary and intermediate files"
-    ],
-    "publication_status": "NOT_PUBLISHED",
-    "verification": {
-        "source_file_existence": "PASS",
-        "sha256_copy_verification": "PASS",
-        "json_validation": "PASS"
+  "project": "Astra Stock AI",
+  "release_package": "Public_Release",
+  "created_at_utc": "2026-12-27T17:07:18.240574+00:00",
+  "release_stage": "PUBLISHED",
+  "project_status": "IN_PROGRESS",
+  "integration_status": "READY_WITH_WARNINGS",
+  "operational_status": "NOT_READY",
+  "v25_release_ready": true,
+  "file_count": 14,
+  "files": [
+    {
+      "release_path": "README.md",
+      "original_project_path": "README.md",
+      "size_bytes": 3909,
+      "sha256": "45c7f8dcdcde9e6253d63f5e531e40c99971b2e557391f88c485b84c6929ca54",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Documentation/ASTRA_ARCHITECTURE.md",
+      "original_project_path": "09_Final_Documentation_and_Release/ASTRA_ARCHITECTURE.md",
+      "size_bytes": 2681,
+      "sha256": "264f54474fd8c3e5ba49c5ecf8d679e7fc4b194a4c1af304f718c4012202854b",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Documentation/ASTRA_MODEL_METHODOLOGY.md",
+      "original_project_path": "09_Final_Documentation_and_Release/ASTRA_MODEL_METHODOLOGY.md",
+      "size_bytes": 1810,
+      "sha256": "f281f584cfbe007f4c3012d3c9ce4a5e6cb0df75bab84a8533bc9158f0c1d4cf",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Documentation/ASTRA_PAPER_TRADING.md",
+      "original_project_path": "09_Final_Documentation_and_Release/ASTRA_PAPER_TRADING.md",
+      "size_bytes": 2224,
+      "sha256": "74b950b46a4f2da6749435ec6f7fe566f56027a7cd8191a4562761ad6790b8cf",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Documentation/ASTRA_SETUP_GUIDE.md",
+      "original_project_path": "09_Final_Documentation_and_Release/ASTRA_SETUP_GUIDE.md",
+      "size_bytes": 2083,
+      "sha256": "9dfab9184049358ced51c2227a8025a01b265eb07d9a8d01c951686eddbf2bb8",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Documentation/ASTRA_RELEASE_CHECKLIST.md",
+      "original_project_path": "09_Final_Documentation_and_Release/ASTRA_RELEASE_CHECKLIST.md",
+      "size_bytes": 2053,
+      "sha256": "3a46f7fe109e7ba7c1a624acbd6e7be768d9fb7ef403c4f9a16e987ab36424b9",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Documentation/ASTRA_V25_RELEASE_NOTES.md",
+      "original_project_path": "05_Intelligent_Compute_Engine/Documentation/ASTRA_V25_RELEASE_NOTES.md",
+      "size_bytes": 2084,
+      "sha256": "33a0107455732d6a8658e392b1499136cb87be69a0b8a934973088bbb8c2787a",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Documentation/ASTRA_PHASE8_FINAL_VALIDATION.md",
+      "original_project_path": "08_Integration_and_Validation/ASTRA_PHASE8_FINAL_VALIDATION_V1.md",
+      "size_bytes": 2494,
+      "sha256": "376072deccf6d2860e6ddea86358048da3c0824e3da43788b8e37c31846b79a1",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Documentation/ASTRA_PHASE8_CLOSURE.md",
+      "original_project_path": "08_Integration_and_Validation/ASTRA_PHASE8_CLOSURE.md",
+      "size_bytes": 945,
+      "sha256": "2cb1667aef741a114ab8270c53dbdd8082efc0e85978aa278cd74b4cd35623db",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Source/astra_intelligent_compute_v25.py",
+      "original_project_path": "05_Intelligent_Compute_Engine/Engine/astra_intelligent_compute_v25.py",
+      "size_bytes": 8471,
+      "sha256": "6c9730b60ca73155e3f5639431731c6366c49c2f7116d68bc00a0568c96bf662",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Configuration/astra_model_config_corrected.json",
+      "original_project_path": "01_Models_and_Configuration/Model_Configurations/astra_model_config_corrected.json",
+      "size_bytes": 510,
+      "sha256": "960ed070d53d7789638684e11d5fa8a3b70f0030e400252e1a8cc9c267f7323f",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Configuration/astra_intelligent_compute_v25_config.json",
+      "original_project_path": "05_Intelligent_Compute_Engine/Configuration/astra_intelligent_compute_v25_config.json",
+      "size_bytes": 1351,
+      "sha256": "b14c27d76d5c04db4af5ee7a616d27c31fb861cd7d14be34758448b97fcaa160",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Validation/astra_v25_release_confirmation.json",
+      "original_project_path": "05_Intelligent_Compute_Engine/Validation_Reports/astra_v25_corrected_release_confirmation.json",
+      "size_bytes": 496,
+      "sha256": "ba4f8ed72b46415965a55a9470025b8247a2d437b8f6f30af4cabc5227c5541e",
+      "verification": "PASS"
+    },
+    {
+      "release_path": "Validation/ASTRA_PHASE8_FINAL_VALIDATION.json",
+      "original_project_path": "08_Integration_and_Validation/ASTRA_PHASE8_FINAL_VALIDATION_V1.json",
+      "size_bytes": 4197,
+      "sha256": "5c6caada8a09dd81494fabf88de11637d8a0177f85daa9eb87b89d950ea58949",
+      "verification": "PASS"
     }
+  ],
+  "excluded_categories": [
+    "Live and historical paper-trading ledgers",
+    "Raw market data",
+    "Frozen model binaries",
+    "Backup files",
+    "Generated performance dashboard pending visual review",
+    "Temporary and intermediate files"
+  ],
+  "publication_status": "PUBLISHED",
+  "verification": {
+    "source_file_existence": "PASS",
+    "sha256_copy_verification": "PASS",
+    "json_validation": "PASS"
+  },
+  "published_commit": "e620b2a1fb71ee269d884c44766e1b9f91eed0fb",
+  "github_repository": "https://github.com/SVishwakarmaData/Astra-Stock-AI"
 }
