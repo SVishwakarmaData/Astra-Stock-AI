@@ -1,0 +1,163 @@
+{
+  "project": "Astra Stock AI",
+  "phase": 8,
+  "phase_name": "Integration and Final Validation",
+  "generated_at_utc": "2026-12-27T11:15:00.621079+00:00",
+  "integration_status": "READY_WITH_WARNINGS",
+  "operational_status": "NOT_READY",
+  "checks": [
+    {
+      "check": "file_live_ledger",
+      "status": "PASS",
+      "detail": "astra_live_paper_trading_ledger.csv"
+    },
+    {
+      "check": "file_historical_ledger",
+      "status": "PASS",
+      "detail": "astra_paper_trading_ledger_C10_clean.csv"
+    },
+    {
+      "check": "file_unified_ledger",
+      "status": "PASS",
+      "detail": "ASTRA_C10_UNIFIED_LEDGER_V1.csv"
+    },
+    {
+      "check": "file_prediction",
+      "status": "PASS",
+      "detail": "astra_latest_prediction_C10.json"
+    },
+    {
+      "check": "file_corrected_config",
+      "status": "PASS",
+      "detail": "astra_model_config_corrected.json"
+    },
+    {
+      "check": "file_frozen_model",
+      "status": "PASS",
+      "detail": "astra_frozen_model_corrected.joblib"
+    },
+    {
+      "check": "file_market_data",
+      "status": "PASS",
+      "detail": "astra_reliance_raw_data_clean.csv"
+    },
+    {
+      "check": "file_v25_module",
+      "status": "PASS",
+      "detail": "astra_intelligent_compute_v25.py"
+    },
+    {
+      "check": "file_v25_config",
+      "status": "PASS",
+      "detail": "astra_intelligent_compute_v25_config.json"
+    },
+    {
+      "check": "file_v25_release",
+      "status": "PASS",
+      "detail": "astra_v25_corrected_release_confirmation.json"
+    },
+    {
+      "check": "live_ledger_integrity",
+      "status": "PASS",
+      "detail": "16 records"
+    },
+    {
+      "check": "historical_ledger_integrity",
+      "status": "PASS",
+      "detail": "1 records"
+    },
+    {
+      "check": "unified_row_preservation",
+      "status": "PASS",
+      "detail": "17 unified rows"
+    },
+    {
+      "check": "unified_source_labels",
+      "status": "PASS",
+      "detail": "Source labels present"
+    },
+    {
+      "check": "unified_source_coverage",
+      "status": "PASS",
+      "detail": "{'LIVE_LEDGER': 16, 'HISTORICAL_LEDGER': 1}"
+    },
+    {
+      "check": "unified_duplicate_check",
+      "status": "PASS",
+      "detail": "0 duplicate records"
+    },
+    {
+      "check": "corrected_model_C10",
+      "status": "PASS",
+      "detail": "C=10.0"
+    },
+    {
+      "check": "frozen_model_integrity",
+      "status": "PASS",
+      "detail": "SHA256: a89641a41f397690c003da6f51210586eecd1324719ae7b552dadebaef6821a7"
+    },
+    {
+      "check": "prediction_model_identity",
+      "status": "PASS",
+      "detail": "logreg_C_10.0"
+    },
+    {
+      "check": "prediction_ticker",
+      "status": "PASS",
+      "detail": "RELIANCE.NS"
+    },
+    {
+      "check": "prediction_freshness",
+      "status": "WARNING",
+      "detail": "Prediction=2026-11-12 00:00:00; latest live signal=2026-12-22 00:00:00"
+    },
+    {
+      "check": "market_data_date_coverage",
+      "status": "PASS",
+      "detail": "1264 rows; latest date=2026-12-24 00:00:00+05:30"
+    },
+    {
+      "check": "v25_python_syntax",
+      "status": "PASS",
+      "detail": "Module parses successfully"
+    },
+    {
+      "check": "v25_release_confirmation",
+      "status": "PASS",
+      "detail": "Release report contains READY"
+    },
+    {
+      "check": "initial_integration_report",
+      "status": "PASS",
+      "detail": "Report readable"
+    }
+  ],
+  "statistics": {
+    "passed": 24,
+    "warnings": 1,
+    "failed": 0,
+    "live_ledger_rows": 16,
+    "historical_ledger_rows": 1,
+    "unified_ledger_rows": 17,
+    "unified_duplicates": 0
+  },
+  "prediction": {
+    "signal_date": "2026-11-12 00:00:00",
+    "latest_live_signal_date": "2026-12-22 00:00:00",
+    "latest_market_data_date": "2026-12-24 00:00:00+05:30",
+    "fresh": false
+  },
+  "model": {
+    "name": "logreg_C_10.0",
+    "configured_C": 10.0,
+    "frozen_model_sha256": "a89641a41f397690c003da6f51210586eecd1324719ae7b552dadebaef6821a7"
+  },
+  "v25_release_ready": true,
+  "safety": {
+    "live_ledger_modified": false,
+    "historical_ledger_modified": false,
+    "frozen_model_modified": false,
+    "prediction_modified": false,
+    "market_data_modified": false
+  }
+}

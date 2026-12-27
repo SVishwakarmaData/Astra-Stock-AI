@@ -1,0 +1,45 @@
+{
+    "version": "25.0",
+    "workload_categories": {
+        "SMALL": {
+            "max_matrix_size": 3000,
+            "transfer_risk": "HIGH"
+        },
+        "MEDIUM": {
+            "max_matrix_size": 10000,
+            "transfer_risk": "MODERATE"
+        },
+        "LARGE": {
+            "max_matrix_size": 30000,
+            "transfer_risk": "LOWER RELATIVE OVERHEAD"
+        },
+        "EXTREME": {
+            "max_matrix_size": null,
+            "transfer_risk": "RESOURCE DEPENDENT"
+        }
+    },
+    "memory_safety": {
+        "safety_fraction": 0.7,
+        "matrix_memory_multiplier": 3,
+        "data_type_bytes": 4,
+        "additional_safety_multiplier": 1.5
+    },
+    "benchmark_policy": {
+        "require_verification": "PASSED",
+        "require_exact_workload_match": true,
+        "require_exact_matrix_size_match": true,
+        "unmatched_execution_time": null
+    },
+    "resource_policy": {
+        "gpu_requires_cuda": true,
+        "gpu_requires_memory_check": true,
+        "gpu_requires_matching_benchmark": true,
+        "unknown_workload_default": "COLAB_CPU"
+    },
+    "transfer_policy": {
+        "HIGH": "CPU_PREFERRED",
+        "MODERATE": "GPU_ALLOWED_IF_VERIFIED",
+        "LOWER RELATIVE OVERHEAD": "GPU_ALLOWED_IF_VERIFIED",
+        "RESOURCE DEPENDENT": "GPU_ALLOWED_IF_ALL_SAFETY_CHECKS_PASS"
+    }
+}

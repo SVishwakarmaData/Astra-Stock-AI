@@ -1,0 +1,19 @@
+{
+  "ticker": "RELIANCE.NS",
+  "model_name": "logreg_C_10.0",
+  "C": 10.0,
+  "features": [
+    "return_1d",
+    "return_2d",
+    "return_5d",
+    "volatility_5d",
+    "distance_ma20",
+    "distance_ma50"
+  ],
+  "cost_per_side": 0.002,
+  "model_status": "Corrected frozen model after Lesson 7",
+  "training_scope": "Lesson 7 pre-holdout data only",
+  "training_rows": 1005,
+  "training_end_date": "2026-02-16",
+  "strategy": "Signal at close t; hypothetical entry at close t+1; hypothetical exit at close t+2"
+}
